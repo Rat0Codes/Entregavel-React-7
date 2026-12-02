@@ -32,6 +32,3 @@ src/
 
 Separar `pages`, `components` e `services` deixa cada parte do projeto com uma responsabilidade clara. As páginas organizam a tela e a navegação, os componentes reutilizáveis evitam duplicação de interface e os services concentram a comunicação com APIs. Em um projeto que cresce, essa separação facilita encontrar arquivos, testar cada parte, corrigir problemas e reutilizar código sem criar componentes gigantes e difíceis de manter.
 
-## Link do GitHub
-
-Será adicionado manualmente após a criação do repositório.
